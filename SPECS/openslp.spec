@@ -2,7 +2,7 @@
 Summary: Open implementation of Service Location Protocol V2
 Name:    openslp
 Version: 2.0.0
-Release: 19%{?dist}
+Release: 20%{?dist}
 
 License: BSD
 URL:     http://sourceforge.net/projects/openslp/
@@ -178,6 +178,10 @@ rm -rf $RPM_BUILD_ROOT
 
 
 %changelog
+* Thu Jul 21 2022 Vitezslav Crhonek <vcrhonek@redhat.com> - 2.0.0-20
+- Rebuild
+  Resolves: #2104692
+
 * Tue Jun 15 2021 Vitezslav Crhonek <vcrhonek@redhat.com> - 2.0.0-19
 - Move slp.spi from -server to the main package
   Resolves: #1965649
